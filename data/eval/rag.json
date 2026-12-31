@@ -1,0 +1,12 @@
+[
+  {"question": "What day does Robotics Club meet?", "source": "clubs.md", "must_have": "Tuesday"},
+  {"question": "How many books can I borrow at a time?", "source": "library.md", "must_have": "4"},
+  {"question": "How much does a full lunch cost?", "source": "lunch.md", "must_have": "3 dollars"},
+  {"question": "When is the science fair?", "source": "science-fair.md", "must_have": "March 12"},
+  {"question": "What does the grade 7 trip to the planetarium cost?", "source": "field-trips.md", "must_have": "9 dollars"},
+  {"question": "Where do phones stay during the day?", "source": "technology.md", "must_have": "locker"},
+  {"question": "What time does the first bell ring?", "source": "handbook.md", "must_have": "8:10"},
+  {"question": "Who coaches basketball?", "source": "sports.md", "must_have": "Bell"},
+  {"question": "I lost my mobile. Who do I ask?", "source": null, "must_have": "don't know"},
+  {"question": "What is the wifi password?", "source": null, "must_have": "don't know"}
+]

@@ -1,0 +1,8 @@
+[
+  {"question": "How many students are there?", "answer": [[36]]},
+  {"question": "How many students are in each grade?", "answer": [[6, 12], [7, 12], [8, 12]]},
+  {"question": "What is the longest book?", "answer": [["Planet of Glass", 310]]},
+  {"question": "Which club has the most members?", "answer": [["Robotics Club", 14]]},
+  {"question": "What is the most popular book?", "answer": [["The Clockwork Fox", 9]]},
+  {"question": "How many books are not returned yet?", "answer": [[3]]}
+]

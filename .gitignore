@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Your secrets. NEVER share this file.
+.env
+
+# Files the course creates when you run it
+storage/
+output/
+
+# The built website
+_site/
